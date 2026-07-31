@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KJ18 - Tarefa 2: Opposites & Measuring Length</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#fef9ef;color:#1a1a2e;padding:20px;max-width:900px;margin:0 auto}
+h1{text-align:center;font-size:28px;color:#0369a1;margin-bottom:5px}
+.sub{text-align:center;color:#666;font-size:14px;margin-bottom:20px}
+.card{background:#fff;border-radius:20px;padding:20px;margin-bottom:20px;box-shadow:0 4px 15px rgba(0,0,0,.08)}
+.card h2{font-size:20px;margin-bottom:12px;padding-bottom:8px;border-bottom:3px solid #bae6fd}
+.card h2 .emoji{margin-right:8px}
+.video-wrap{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px}
+.video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%}
+.opos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.opos-item{background:#fff7ed;border-radius:12px;padding:10px;border:2px solid #ffedd5;display:flex;justify-content:space-between;align-items:center;gap:6px}
+.opos-item .side{text-align:center;flex:1}
+.opos-item .icon{font-size:26px;display:block;margin-bottom:3px}
+.opos-item .en{display:block;font-size:15px;font-weight:700;color:#e85d04}
+.opos-item .pt{display:block;font-size:11px;color:#666}
+.opos-sep{color:#bbb;font-weight:700;font-size:18px}
+.shape-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.shape-item{background:#e0f2fe;border-radius:12px;padding:12px;text-align:center;border:2px solid #bae6fd}
+.shape-item .icon{font-size:36px;display:block;margin-bottom:5px}
+.shape-item .en{font-size:16px;font-weight:700;color:#0369a1}
+.shape-item .pt{font-size:12px;color:#666;display:block;margin-top:4px}
+.atividade{background:#f0fdf4;border-radius:12px;padding:14px;margin-bottom:10px;border-left:5px solid #22c55e}
+.atividade h3{font-size:15px;color:#15803d;margin-bottom:5px}
+.atividade p{font-size:13px;color:#444}
+.check{display:inline-block;width:18px;height:18px;border:2px solid #22c55e;border-radius:4px;margin-right:8px;vertical-align:middle}
+.game-area{margin-top:14px;padding-top:14px;border-top:2px dashed #e0e0e0}
+.game-title{font-size:15px;font-weight:700;color:#0369a1;margin-bottom:10px}
+.game-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.game-col{min-width:0;display:flex;flex-direction:column;gap:8px}
+.game-btn{border:3px solid #bae6fd;background:#f0f9ff;border-radius:12px;padding:10px;font-weight:700;color:#0369a1;cursor:pointer;font-family:inherit;transition:transform .15s;text-align:center;line-height:1.2;width:100%}
+.game-btn:hover{transform:scale(1.04)}
+.game-btn.sel{border-color:#e85d04;background:#fff7ed}
+.game-btn.certo{border-color:#22c55e;background:#f0fdf4;color:#15803d;cursor:default;opacity:.85}
+.game-btn.erro{border-color:#ff6b6b;background:#fff5f5;animation:shake .3s}
+.game-msg{margin-top:10px;font-size:15px;font-weight:700;color:#15803d;text-align:center}
+.game-restart{margin-top:10px;padding:7px 16px;border:none;border-radius:10px;background:#ffd6a5;color:#7c4a03;font-weight:700;cursor:pointer;font-family:inherit}
+.game-restart:hover{transform:scale(1.05)}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.footer{text-align:center;font-size:12px;color:#999;margin-top:20px}
+</style>
+</head>
+<body>
+
+<h1>📏 TAREFA KJ18 — Opposites & Measuring Length</h1>
+<p class="sub">📅 Data de entrega: 10/08 · Assista, aprenda e faça as atividades!</p>
+
+<div class="card">
+<h2><span class="emoji">📖</span> Tarefa 1: Watch the Video</h2>
+<p style="margin-bottom:12px;font-size:14px">Assista ao vídeo <strong>"Measuring Length in Centimetres"</strong>. Preste atenção na régua (ruler) e na fita métrica (measuring tape)!</p>
+<div class="video-wrap">
+<iframe src="https://www.youtube.com/embed/tuBLuIW1U70" title="Measuring Length in Centimetres" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+</div>
+
+<div class="card">
+<h2><span class="emoji">📝</span> Tarefa 2: Opposites Vocabulary</h2>
+<p style="margin-bottom:12px;font-size:13px;color:#666">Adjetivos opostos em inglês. Repita em voz alta e aponte para objetos ao redor!</p>
+<div class="opos-grid">
+<div class="opos-item"><div class="side"><span class="icon">🗼</span><span class="en">Tall</span><span class="pt">Alto</span></div><div class="opos-sep">↔</div><div class="side"><span class="icon">🐈</span><span class="en">Short</span><span class="pt">Baixo</span></div></div>
+<div class="opos-item"><div class="side"><span class="icon">🐘</span><span class="en">Big</span><span class="pt">Grande</span></div><div class="opos-sep">↔</div><div class="side"><span class="icon">🐜</span><span class="en">Small</span><span class="pt">Pequeno</span></div></div>
+<div class="opos-item"><div class="side"><span class="icon">🚧</span><span class="en">Narrow</span><span class="pt">Estreito</span></div><div class="opos-sep">↔</div><div class="side"><span class="icon">🛣️</span><span class="en">Wide</span><span class="pt">Largo</span></div></div>
+<div class="opos-item"><div class="side"><span class="icon">✏️</span><span class="en">Short</span><span class="pt">Curto</span></div><div class="opos-sep">↔</div><div class="side"><span class="icon">🐍</span><span class="en">Long</span><span class="pt">Comprido</span></div></div>
+<div class="opos-item"><div class="side"><span class="icon">🧵</span><span class="en">Thin</span><span class="pt">Fino</span></div><div class="opos-sep">↔</div><div class="side"><span class="icon">📚</span><span class="en">Thick</span><span class="pt">Grosso</span></div></div>
+</div>
+<div id="jogo-opostos"></div>
+</div>
+
+<div class="card">
+<h2><span class="emoji">🏙️</span> Tarefa 3: Around Town & Tools Vocabulary</h2>
+<p style="margin-bottom:12px;font-size:13px;color:#666">Lugares da cidade e ferramentas de medida em inglês. Encontre esses lugares na sua vizinhança e os objetos de medida em casa!</p>
+<div class="shape-grid">
+<div class="shape-item"><span class="icon">💡</span><span class="en">Lamp post</span><span class="pt">Poste</span></div>
+<div class="shape-item"><span class="icon">🏠</span><span class="en">House</span><span class="pt">Casa</span></div>
+<div class="shape-item"><span class="icon">🚲</span><span class="en">Bike lane</span><span class="pt">Ciclovia</span></div>
+<div class="shape-item"><span class="icon">🏞️</span><span class="en">River</span><span class="pt">Rio</span></div>
+<div class="shape-item"><span class="icon">📏</span><span class="en">Ruler</span><span class="pt">Régua</span></div>
+<div class="shape-item"><span class="icon">📐</span><span class="en">Measuring tape</span><span class="pt">Fita métrica</span></div>
+</div>
+<div id="jogo-cidade"></div>
+</div>
+
+<div class="card">
+<h2><span class="emoji">✏️</span> Tarefa 4: Measure It! (ruler &amp; measuring tape)</h2>
+
+<div class="atividade">
+<h3>📏 Activity: Measure with the ruler and the measuring tape</h3>
+<p>Com a régua (ruler) ou a fita métrica (measuring tape), meça <strong>5 objetos da casa</strong> em centímetros (cm) e anote em uma folha. Escreva assim:</p>
+<p style="margin-top:5px;font-size:13px">
+<em>"The book is 20 cm long."</em><br>
+<em>"The table is 70 cm tall."</em><br>
+<em>"The pencil is 12 cm long."</em>
+</p>
+<p style="margin-top:5px">📌 Não se esqueça: <strong>ruler</strong> é a régua e <strong>measuring tape</strong> é a fita métrica.</p>
+</div>
+</div>
+
+<div class="card">
+<h2><span class="emoji">🔍</span> Tarefa 5: Around Town Hunt</h2>
+
+<div class="atividade">
+<h3>🚶 Walk &amp; Describe</h3>
+<p>Saindo para passear, observe a vizinhança. Aponte e diga em inglês:</p>
+<p style="margin-top:5px;font-size:13px">
+<strong>💡 The lamp post is tall.</strong> — O poste é alto.<br>
+<strong>🏠 The house is big / small.</strong> — A casa é grande / pequena.<br>
+<strong>🚲 The bike lane is narrow / wide.</strong> — A ciclovia é estreita / larga.<br>
+<strong>🏞️ The river is long / short.</strong> — O rio é comprido / curto.
+</p>
+<p style="margin-top:5px">Desenhe um dos lugares que você viu e escreva uma frase em inglês sobre ele.</p>
+</div>
+</div>
+
+<div class="card">
+<h2><span class="emoji">🗣️</span> Tarefa 6: Repeat &amp; Match</h2>
+
+<div class="atividade">
+<h3>🗣️ Repeat &amp; Record</h3>
+<p>Pratique falando as palavras da lista de vocabulário. Se puder, grave um áudio de 30s falando os opostos em inglês (tall, short, big, small, narrow, wide, long, thin, thick).</p>
+</div>
+
+<div class="atividade">
+<h3>📝 Match the opposites</h3>
+<p>Copie em uma folha e ligue cada palavra ao seu oposto:</p>
+<p style="margin-top:5px;font-size:13px">
+1. Tall ______ (big / <strong>short</strong> / thin)<br>
+2. Small ______ (<strong>big</strong> / wide / long)<br>
+3. Narrow ______ (thick / tall / <strong>wide</strong>)<br>
+4. Long ______ (<strong>short</strong> / small / narrow)<br>
+5. Thin ______ (<strong>thick</strong> / tall / big)
+</p>
+</div>
+</div>
+
+<div class="card" style="background:#fffbeb">
+<p style="font-size:14px;color:#92400e"><strong>📌 Instruções para os pais:</strong></p>
+<ul style="font-size:13px;color:#92400e;margin-top:8px;padding-left:20px">
+<li>📝 Ajude a criança a seguir cada passo da página</li>
+<li>🔊 Incentive a repetir as palavras em inglês em voz alta</li>
+<li>📏 A régua e a fita métrica podem ser encontradas em casa — mostre como medir em centímetros (cm)</li>
+<li>🚶 No passeio pela vizinhança, aponte o lamp post, a house, a bike lane e o river</li>
+<li>✅ O importante é a criança associar a imagem à palavra em inglês, não traduzir perfeitamente</li>
+</ul>
+</div>
+
+<div class="card" style="background:#f0f7ff">
+<h2><span class="emoji">🎬</span> Vídeo da Semana</h2>
+<p style="font-size:13px;color:#666;margin-bottom:12px">📌 O ideal é que a criança assista <strong>mais de uma vez</strong> para fixar o vocabulário trabalhado em sala.</p>
+
+<div style="background:#e0f2fe;border-radius:12px;padding:14px">
+<p style="font-size:14px"><strong>🎥 Measuring Length in Centimetres</strong></p>
+<p style="font-size:13px;color:#666">Como medir comprimento em centímetros com a régua</p>
+<a href="https://www.youtube.com/watch?v=tuBLuIW1U70" target="_blank" style="font-size:13px;color:#7c3aed">Assistir →</a>
+</div>
+</div>
+
+<div class="card" style="background:#f3e8ff">
+<h2><span class="emoji">🎮</span> Jogos Extras para Praticar</h2>
+<p style="font-size:13px;color:#666;margin-bottom:12px">📌 Não é tarefa — mas ótimo para fixar o vocabulário brincando!</p>
+
+<div style="background:#faf5ff;border-radius:12px;padding:14px">
+<p style="font-size:14px"><strong>🎯 Opposite Adjectives</strong></p>
+<p style="font-size:13px;color:#666">Jogo online para praticar os adjetivos opostos (tall, short, big, small, narrow, wide, long, thin, thick)</p>
+<a href="https://wordwall.net/pt/resource/54541890/additional-language/opposite-adjectives" target="_blank" style="font-size:13px;color:#7c3aed">Jogar agora →</a>
+</div>
+</div>
+
+<div class="footer">
+<p>KJ18 — Amanda · Tarefa baseada no livro KIDS 1B — Opposites &amp; Around Town</p>
+</div>
+
+<script>
+function shuffle(arr){
+  const a=arr.slice();
+  for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+  return a;
+}
+
+function criarJogo(el, itens){
+  el._dados = itens;
+  const icons = shuffle(itens);
+  const words = shuffle(itens);
+  let sel=null, feitos=0;
+
+  el.innerHTML =
+    '<div class="game-area">' +
+    '<div class="game-title">🖱️ Ligue a imagem à palavra:</div>' +
+    '<div class="game-cols">' +
+    '<div class="game-col" data-col="icon"></div>' +
+    '<div class="game-col" data-col="word"></div>' +
+    '</div>' +
+    '<div class="game-msg" style="display:none">🎉 Great job! Você ligou tudo certinho!</div>' +
+    '<button class="game-restart">🔄 Jogar de novo</button>' +
+    '</div>';
+
+  const colI = el.querySelector('[data-col=icon]');
+  const colW = el.querySelector('[data-col=word]');
+
+  for(const it of icons){
+    const b=document.createElement('button');
+    b.className='game-btn';
+    b.style.fontSize='26px';
+    b.textContent=it.i;
+    b.dataset.word=it.w;
+    b.addEventListener('click', function(){ selecionar(this); });
+    colI.appendChild(b);
+  }
+  for(const it of words){
+    const b=document.createElement('button');
+    b.className='game-btn';
+    b.textContent=it.w;
+    b.dataset.word=it.w;
+    b.addEventListener('click', function(){ tentar(this); });
+    colW.appendChild(b);
+  }
+
+  el.querySelector('.game-restart').addEventListener('click', function(){
+    criarJogo(el, itens);
+  });
+
+  function selecionar(b){
+    if(b.classList.contains('certo')) return;
+    if(sel) sel.classList.remove('sel');
+    sel=b;
+    b.classList.add('sel');
+  }
+
+  function tentar(b){
+    if(!sel || b.classList.contains('certo')) return;
+    if(sel.dataset.word === b.dataset.word){
+      sel.classList.remove('sel');
+      sel.classList.add('certo');
+      b.classList.add('certo');
+      sel=null;
+      feitos++;
+      if(feitos===itens.length){
+        el.querySelector('.game-msg').style.display='block';
+      }
+    }else{
+      const s=sel;
+      s.classList.add('erro');
+      b.classList.add('erro');
+      sel=null;
+      setTimeout(function(){
+        s.classList.remove('sel','erro');
+        b.classList.remove('erro');
+      },400);
+    }
+  }
+}
+
+const opostos=[
+  {i:'🗼',w:'Tall'},{i:'🐈',w:'Short'},{i:'🐘',w:'Big'},{i:'🐜',w:'Small'},
+  {i:'🚧',w:'Narrow'},{i:'🛣️',w:'Wide'},{i:'✏️',w:'Short'},{i:'🐍',w:'Long'},
+  {i:'🧵',w:'Thin'},{i:'📚',w:'Thick'}
+];
+
+const cidade=[
+  {i:'💡',w:'Lamp post'},{i:'🏠',w:'House'},{i:'🚲',w:'Bike lane'},
+  {i:'🏞️',w:'River'},{i:'📏',w:'Ruler'},{i:'📐',w:'Measuring tape'}
+];
+
+criarJogo(document.getElementById('jogo-opostos'), opostos);
+criarJogo(document.getElementById('jogo-cidade'), cidade);
+</script>
+
+</body>
+</html>
